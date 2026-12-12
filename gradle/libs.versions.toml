@@ -45,7 +45,7 @@ compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "
 spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
 moduleGradleAssertion = { id = "com.jraska.module.graph.assertion", version.ref = "moduleGraphAssertion" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
-cacheFixPlugin = { id = "org.gradle.android.cache-fix", version = "3.0.1" }
+cacheFixPlugin = { id = "org.gradle.android.cache-fix", version = "3.0.3" }
 sqldelight = { id = "app.cash.sqldelight", version.ref = "sqldelight" }
 licensee = { id = "app.cash.licensee", version.ref = "licensee" }
 deployGate = { id = "deploygate", version.ref = "deployGate" }
